@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <meta name="description" content="Portafolio profesional de Jose Eduardo Jaquez - Ingeniero en Sistemas, Full Stack Developer, Analista de Datos y Docente Universitario.">
+  <meta name="keywords" content="Jose Eduardo Jaquez, Full Stack, Data Analyst, Power BI, Python, C#, .NET, UI/UX">
+  <meta name="author" content="Jose Eduardo Jaquez">
+  <title>JAQUEZ.DEV | Ingeniero en Sistemas</title>
+  <!-- Bootstrap 5 + Icons + FontAwesome -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- CSS Personalizado -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-mode">
+
+  <!-- Canvas Matrix de fondo -->
+  <canvas id="matrix-canvas"></canvas>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#"><i class="fas fa-microchip me-2"></i> JAQUEZ.DEV 👾</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#hero">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tech">Stack</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experiencia">Experiencia</a></li>
+          <li class="nav-item"><a class="nav-link" href="#videos">Videos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          <li class="nav-item"><button id="darkLightToggle" class="btn btn-mode ms-2"><i class="fas fa-moon"></i> <span id="modeText">Dark</span></button></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container mt-5 pt-4">
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section row align-items-center g-5">
+      <div class="col-md-7 order-md-1 order-2">
+        <span class="badge bg-primary mb-2"><i class="fas fa-terminal"></i> CYBERPUNK_EDITION</span>
+        <h1 class="display-4 fw-bold">Jose Eduardo Jaquez👨‍💻</h1>
+        <div class="hero-tags mb-3">
+          <span class="hero-tag">🖥️ Futuro Ingeniero de Software</span>
+          <span class="hero-tag">🌐 Desarrollador Web</span>
+          <span class="hero-tag">👨‍💻 Creador de Soluciones Digitales</span>
+          <span class="hero-tag">🤖 Apasionado por la Tecnología</span>
+        </div>
+        <div class="bio-text">
+          <p>Estudiante universitario de la Universidad O&M, apasionado por el desarrollo de software y la creación de experiencias digitales 💡<strong>Cuento con experiencia en diseño y desarrollo web utilizando HTML, CSS y JavaScript, manejando control de versiones con GitHub y despliegue de proyectos web con Vercel</strong>
+        Mi perfil se complementa con experiencia en el desarrollo de aplicaciones en la nube y diseño de interfaces para aplicaciones móviles 📱, siempre buscando aprender e implementar las mejores tecnologías.</p>
+        </div>
+        <div class="mt-3">
+          <a href="#contacto" class="btn btn-outline-info btn-lg me-2"><i class="fas fa-paper-plane"></i> Contáctame</a>
+          <a href="#proyectos" class="btn btn-outline-info btn-lg"><i class="fas fa-code-branch"></i> Ver Proyectos</a>
+        </div>
+      </div>
+      <div class="col-md-5 order-md-2 order-1 text-center">
+        <img src="Mi avata.jpg" alt="Jose Eduardo Jaquez" class="hero-img img-fluid p-2">
+      </div>
+    </section>
+      <!-- Stack Tecnológico Detallado -->
+      <section id="tech" class="mt-5">
+        <h3 class="text-center mb-4"><i class="fas fa-tools me-2"></i> Stack Tecnológico Completo</h3>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <div class="card-tech p-3">
+              <h5 class="text-info mb-3"><i class="fas fa-code me-2"></i>Lenguajes de Programación</h5>
+              <ul class="list-unstyled">
+                <li>✓ Python</li>
+                <li>✓ JavaScript (JS)</li>
+                <li>✓ C#</li>
+                <li>✓ PHP</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="card-tech p-3">
+              <h5 class="text-info mb-3"><i class="fas fa-globe me-2"></i>Desarrollo Web (Frontend)</h5>
+              <ul class="list-unstyled">
+                <li>✓ HTML</li>
+                <li>✓ CSS</li>
+                <li>✓ React</li>
+                <li>✓ Bootstrap</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="card-tech p-3">
+              <h5 class="text-info mb-3"><i class="fas fa-database me-2"></i>Bases de Datos</h5>
+              <ul class="list-unstyled">
+                <li>✓ SQL Server</li>
+                <li>✓ MySQL</li>
+                <li>✓ Firebase</li>
+                <li>✓ MongoDB</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="card-tech p-3">
+              <h5 class="text-info mb-3"><i class="fas fa-wrench me-2"></i>Herramientas y Plataformas</h5>
+              <ul class="list-unstyled">
+                <li><a href="https://github.com/joseeduardofor?tab=repositories" target="_blank" class="text-decoration-none text-info">✓ GitHub - Repositorios</a></li>
+                <li>✓ Vercel</li>
+                <li>✓ VS Code</li>
+                <li>✓ Figma</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyectos con filtros -->
+    <section id="proyectos" class="mt-5">
+      <h2 class="text-center mb-3"><i class="fas fa-laptop-code"></i> Proyectos </h2>
+      <div class="text-center mb-4">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="web">🌐 Web</button>
+        <button class="filter-btn" data-filter="app">📱 Apps / Diseño</button>
+      </div>
+      <div class="row g-4" id="projectsContainer">
+        <div class="col-md-6 col-lg-4 project-item" data-category="web">
+          <div class="project-card p-3">
+            <img src="Clínica Veterinaria Web.jpeg" class="project-img" alt="veterinaria">
+            <i class="fas fa-hospital-user fs-1 text-info"></i><h4 class="mt-2">Clínica Veterinaria Web</h4><p>HTML5, CSS3, Bootstrap, JS, Vercel.</p><span class="badge-stack">Activo</span>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 project-item" data-category="web">
+          <div class="project-card p-3">
+            <img src="Mi portafolio.jpeg" class="project-img" alt="portafolio">
+            <i class="fas fa-briefcase fs-1 text-info"></i><h4>Portafolio Personal</h4><p>HTML, CSS, JS, GitHub Pages.</p><span class="badge-stack">Activo</span>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 project-item" data-category="web">
+          <div class="project-card p-3">
+            <img src="sistema Gestión Escolar.jpeg" class="project-img" alt="escolar">
+            <i class="fas fa-school fs-1 text-info"></i><h4>Sistema Gestión Escolar</h4><p>PHP, Laravel, MySQL, Tailwind.</p><span class="badge-stack">En desarrollo</span>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 project-item" data-category="app">
+          <div class="project-card p-3">
+            <img src="Prototipo UI - App Estudiantil.jpeg" class="project-img" alt="prototipo">
+            <i class="fas fa-mobile-alt fs-1 text-info"></i><h4>Prototipo UI - App Estudiantil</h4><p>UI/UX, Figma, mobile-first.</p><span class="badge-stack">Diseño</span>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 project-item" data-category="app">
+          <div class="project-card p-3">
+            <img src="App Control de Mascotas.jpeg" class="project-img" alt="mascotas">
+            <i class="fas fa-paw fs-1 text-info"></i><h4>App Control de Mascotas</h4><p>React Native, UX research.</p><span class="badge-stack">Prototipo</span>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 project-item" data-category="app">
+          <div class="project-card p-3">
+            <img src="Dashboard Tareas Inteligentes.jpeg" class="project-img" alt="dashboard">
+            <i class="fas fa-tasks fs-1 text-info"></i><h4>Dashboard Tareas Inteligentes</h4><p>Figma, IA en wireframes.</p><span class="badge-stack">Próximamente</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experiencia con imágenes -->
+    <section id="experiencia" class="mt-5">
+      <h2 class="text-center"><i class="fas fa-briefcase"></i> Experiencia & Formación</h2>
+      <div class="row g-4 mt-2">
+        <div class="col-md-4">
+          <div class="exp-card p-4">
+            <img src="Estudiante Tecnología.jpeg" class="exp-img" alt="universidad">
+            <i class="fas fa-university fs-1"></i>
+            <h4>Estudiante Tecnología</h4>
+            <p>Universidad Dominicana O&M (2024 - Presente).</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="exp-card p-4">
+            <img src="Despliegue en Vercel y GitHub Pages..jpeg" class="exp-img" alt="cloud">
+            <i class="fas fa-cloud-upload-alt fs-1"></i>
+            <h4>Frontend & Cloud</h4>
+            <p>Despliegue en Vercel y GitHub Pages.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="exp-card p-4">
+            <img src="UIUX & Apps Móviles.jpeg" class="exp-img" alt="uiux">
+            <i class="fas fa-paint-brush fs-1"></i>
+            <h4>UI/UX & Apps Móviles</h4>
+            <p>Integración de IA en flujos de diseño.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Videos -->
+    <section id="videos" class="mt-5">
+      <h2 class="text-center mb-4"><i class="fab fa-youtube"></i>Masterclass & Recursos Educativos</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="ratio ratio-16x9"><iframe src="https://www.youtube.com/embed/QR88w8KfSgc" title="C#" allowfullscreen></iframe></div>
+          <p class="mt-2"><strong>Identificador de Tipos de Datos en C#</strong></p>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="ratio ratio-16x9"><iframe src="https://www.youtube.com/embed/5ejlVh69FCI" title="Portafolio" allowfullscreen></iframe></div>
+          <p class="mt-2"><strong>Mi portafolio como Frontend Developer</strong></p>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="ratio ratio-16x9"><iframe src="https://www.youtube.com/embed/sBJo4T7YVrs" title="IA Veterinaria" allowfullscreen></iframe></div>
+          <p class="mt-2"><strong>Crea una Web Veterinaria con IA</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="mt-5 mb-5">
+      <div class="form-contact">
+        <h3 class="text-center"><i class="fas fa-envelope"></i> Contacteme</h3>
+        <form id="contactForm">
+          <div class="row g-3">
+            <div class="col-md-6"><input type="text" class="form-control" id="nombre" placeholder="Nombre completo" required></div>
+            <div class="col-md-6"><input type="email" class="form-control" id="email" placeholder="Correo electrónico" required></div>
+            <div class="col-md-6"><input type="tel" class="form-control" id="telefono" placeholder="Número de teléfono"></div>
+            <div class="col-md-6"></div>
+            <div class="col-12"><textarea class="form-control" id="mensaje" rows="4" placeholder="Mensaje / Consulta profesional" required></textarea></div>
+            <div class="col-12 text-center"><button type="submit" class="btn btn-send text-white"><i class="fas fa-paper-plane"></i> Enviar Mensaje</button></div>
+            <div id="formStatus" class="text-center mt-2"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-cyber">
+    <div class="container text-center">
+      <div class="social-icons mb-3">
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="https://www.youtube.com/@JoseEduardoJaquezEncarnacion" target="_blank"><i class="fab fa-youtube"></i></a>
+        <a href="https://github.com/joseeduardofor?tab=repositories" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+      <p>© 2026 Jose Eduardo Jaquez. Licencia MIT. CERTIFICATION_KEY: 8F7E-3C0D</p>
+      <a href="#" class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i> Volver Arriba</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
